@@ -20,6 +20,12 @@
 
 ---
 
+<img width="1877" height="887" alt="111" src="https://github.com/user-attachments/assets/51c603f2-5d3c-4686-8db0-90409e711485" />
+
+<img width="1873" height="797" alt="222" src="https://github.com/user-attachments/assets/3c3bdf2a-b805-4af5-86bd-d044f86ceaaa" />
+
+
+
 ## 📋 Overview
 
 An end-to-end **Explainable AI** sentiment analysis system that classifies text as **Positive** or **Negative**, compares classical ML with deep learning, and provides **token-level explanations** using LIME. Built for production-style deployment with a Streamlit web app.
