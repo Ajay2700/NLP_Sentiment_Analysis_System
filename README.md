@@ -219,10 +219,6 @@ A detailed **2–3 page project report** is available at [`report/project_report
 
 ---
 
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
 ---
 
 ## 🙏 Acknowledgments
